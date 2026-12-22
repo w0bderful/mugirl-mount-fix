@@ -6,5 +6,5 @@
   <GT_Health>의료 사유로 자동 하차하는 건강 비율 (%, 이 값 이하)</GT_Health>
   <GT_Bleeding>탑승 중 허용하는 출혈 (하루 %, 이 값 초과 시 의료 하차)</GT_Bleeding>
   <GT_Pain>의료 사유로 자동 하차하는 통증 (%, 이 값 이상)</GT_Pain>
-  <GT_ResetTab>기본값 복원</GT_ResetTab>
+  <GM_ResetTab>기본값 복원</GM_ResetTab>
 </LanguageData>

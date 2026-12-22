@@ -123,7 +123,7 @@ public sealed class MountMod : Mod
         list.Label("GT_Pain".Translate() + " " + Settings.mugirlMaximumPain.ToString("P0"));
         Settings.mugirlMaximumPain = list.Slider(Settings.mugirlMaximumPain, .05f, .8f);
         list.Label("GM_MugirlFixHelp".Translate());
-        if (list.ButtonText("GT_ResetTab".Translate()))
+        if (list.ButtonText("GM_ResetTab".Translate()))
         { Settings.mugirlMinorInjuryFix = true; Settings.mugirlMinimumHealth = .8f; Settings.mugirlMaximumBleeding = .05f; Settings.mugirlMaximumPain = .3f; }
         list.End();
     }

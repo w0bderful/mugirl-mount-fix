@@ -6,5 +6,5 @@
   <GT_Health>Medical dismount health threshold (%, at or below)</GT_Health>
   <GT_Bleeding>Tolerated bleeding (percent per day; medical dismount above this)</GT_Bleeding>
   <GT_Pain>Medical dismount pain threshold (%, at or above)</GT_Pain>
-  <GT_ResetTab>Reset to defaults</GT_ResetTab>
+  <GM_ResetTab>Reset to defaults</GM_ResetTab>
 </LanguageData>
