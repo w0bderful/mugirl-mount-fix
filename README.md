@@ -2,7 +2,7 @@
 
 A standalone RimWorld 1.7 patch that prevents Mugirl riders from automatically dismounting solely because of minor injuries.
 
-Version: **3.0.0** · Package ID: `w0bderful.mugirlmountfix`
+Version: **3.0.1** · Package ID: `w0bderful.mugirlmountfix`
 
 ## Requirements
 
